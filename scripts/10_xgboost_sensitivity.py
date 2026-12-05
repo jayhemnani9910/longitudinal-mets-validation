@@ -40,7 +40,6 @@ import xgboost as xgb
 from sklearn.metrics import roc_auc_score
 from sklearn.model_selection import GroupKFold
 
-
 CSV_PATH = "data/processed/cohort_with_scores.csv"
 RDS_PATH = "data/processed/cohort_with_scores.rds"
 
